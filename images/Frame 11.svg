@@ -1,0 +1,18 @@
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="44" height="44" rx="6" fill="url(#paint0_radial_7_55)" fill-opacity="0.25"/>
+<path d="M26.5386 16.3922L22.0483 19.8965L17.4553 16.3922V16.3932L17.4609 16.3979V21.3049L21.9966 24.8849L26.5386 21.4431V16.3922Z" fill="#EA4335"/>
+<path d="M27.7173 15.5398L26.5381 16.3922V21.4431L30.2487 18.5942V16.8781C30.2487 16.8781 29.7983 14.4269 27.7173 15.5398Z" fill="#FBBC05"/>
+<path d="M26.5381 21.4431V27.9943H29.3821C29.3821 27.9943 30.1914 27.911 30.2496 26.9885V18.5942L26.5381 21.4431Z" fill="#34A853"/>
+<path d="M17.4627 28.0001V21.3049L17.4553 21.3002L17.4627 28.0001Z" fill="#C5221F"/>
+<path d="M17.4551 16.393L16.2823 15.5454C14.2013 14.4325 13.75 16.8827 13.75 16.8827V18.5988L17.4551 21.3V16.393Z" fill="#C5221F"/>
+<path d="M17.4553 16.3933V21.3003L17.4627 21.3051V16.3981L17.4553 16.3933Z" fill="#C5221F"/>
+<path d="M13.75 18.6001V26.9943C13.8073 27.9178 14.6175 28.0002 14.6175 28.0002H17.4616L17.4551 21.3003L13.75 18.6001Z" fill="#4285F4"/>
+<defs>
+<radialGradient id="paint0_radial_7_55" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(45) scale(62.2254)">
+<stop stop-color="#4285F4"/>
+<stop offset="0.359626" stop-color="#EA4335"/>
+<stop offset="0.684867" stop-color="#FBBC05"/>
+<stop offset="1" stop-color="#34A853"/>
+</radialGradient>
+</defs>
+</svg>
